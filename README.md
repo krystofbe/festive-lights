@@ -14,9 +14,9 @@ Christmas lights for your Mac: a garland under the menu bar, lights on the Dock,
 
 ## What it does
 
-- Hangs a pine garland (two variants) or a classic string of lights under the menu bar and on the Dock. Patterns, speed, size and sag are adjustable.
+- Hangs a pine garland (two variants) or a classic string of lights under the menu bar and on the Dock. Pick a look (subtle, festive or lavish) so window titles and Dock icons stay readable, and a pattern (steady, twinkle, chase).
 - The bulbs slide aside when your pointer comes near, so the menu bar stays usable. Clicks always go through lights and snow.
-- Snow falls across the screen and settles on top of your windows. Shake a window to clear it, or start a snowstorm with one click.
+- Snow falls across the screen and settles on top of your windows, but never on the one you are working in. Shake a window to clear it, or start a snowstorm with one click.
 - Works on several displays and follows the Dock when it moves. A full-screen app hides the lights only on its own display.
 - Pause everything from the menu bar, for example during a presentation. In Low Power Mode it gets calmer on its own.
 - English and German.
